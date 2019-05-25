@@ -9,7 +9,7 @@ Android Studio是一个高级安卓软件开发环境。专业安卓开发者同
     * [Required Materials？](https://github.com/ftctechnh/ftc_app/wiki/Required-Materials)
     * [使用安卓设备](https://github.com/ftctechnh/ftc_app/wiki/Using-Your-Android-Device)
 2. 硬件配置
-    * [配置安卓设备](https://github.com/ftctechnh/ftc_app/wiki/Configuring-Your-Android-Devices)
+    * [配置安卓设备](https://github.com/CandyZQ/FTC-Wiki-Chinese-Ver./wiki/配置安卓设备)
     * [连接安卓设备与主控](https://github.com/ftctechnh/ftc_app/wiki/Connecting-Devices-to-an-Expansion-Hub)
     * [硬件配置](https://github.com/ftctechnh/ftc_app/wiki/Configuring-Your-Hardware)
 3. 安装Android Studio
