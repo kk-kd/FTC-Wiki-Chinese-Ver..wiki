@@ -2,7 +2,7 @@
 
 下面的控制程序使用了一个更复杂的电机控制类（叫做“DcMotorEx”）来调整 PID 参数。被调参的是在 RUN_USING_ENCODER 模式下名为 "left_drive"的一个电机。程序中用了 DcMotorEx 类中的 setPIDCoefficient 方法进行调参，这个方法在普通电机类中是没有的。
 
-需要注意的是，在重启 REV 主控后，更改过的 PID 参数不会保存下来。如果想要永久性地改变 PID 参数，你应该考虑将相关参数存储在安卓手机中。安卓开发者网站有关于如何在安卓设备中保存数据的教程可供参考。(见 https://developer.android.com/training/basics/data-storage/index.html).
+需要注意的是，在重启 REV 主控后，更改过的 PID 参数不会保存下来。如果想要永久性地改变 PID 参数，你应该考虑将相关参数存储在安卓手机中。安卓开发者网站有关于如何在安卓设备中保存数据的教程可供参考。(见 https://developer.android.com/training/basics/data-storage/index.html)。（<当然嫌麻烦就每次重启以后跑一遍这个程序啦>）
 
 ```
 package org.firstinspires.ftc.teamcode;
