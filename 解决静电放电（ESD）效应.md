@@ -17,7 +17,7 @@
 想象一下，当你脚上穿着棉袜子摩擦地板，然后碰一下门把手时会发生什么：不出意外的话你会被电到（<这是一个有味道的例子>)。当两个表面接触时，它们将稍微相互吸附。这意味着这两个表面会共享电子。如果它们是由不同材料做成的，电子也许不会均匀分布在这两个物体之间。当这两个表面分开时，它们就带电了。这个现象叫做摩擦生电。
 
 <p align="center"><img src="https://github.com/FIRST-Tech-Challenge/WikiSupport/blob/master/ftc_app/images/esd/triboelectric.png" width="400"></p>
-<p align="center">Robots become charged due to the triboelectric effect.</p>
+<p align="center">机器因为摩擦生电而带电</p>
 
 就像你的棉袜与地毯摩擦会使你带电一样，机器人的轮子与场地摩擦会使机器人的金属框架带电。许多其它材料，比如说塑料和橡胶，也拥有同样的特性。因为摩擦生电的原理是将一个物体上的电荷转移到另一个物体上，所以两个物体的带电量是相同的(<这里指电量相等但是符号相反，比如说+5与-5伏>)。在 FTC 机器上，正电子会聚集在轮子上，而负电子聚集在场地的海绵板上。
 
