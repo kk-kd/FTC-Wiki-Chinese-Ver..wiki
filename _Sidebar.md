@@ -7,3 +7,4 @@
 7.  [Android Studio 教程](https://github.com/CandyZQ/FTC-Wiki-Chinese-Ver./wiki/Android-Studio教程)
 8.  [进阶](https://github.com/CandyZQ/FTC-Wiki-Chinese-Ver./wiki/进阶)
 9.  [疑难解答](https://github.com/CandyZQ/FTC-Wiki-Chinese-Ver./wiki/%E7%96%91%E9%9A%BE%E8%A7%A3%E7%AD%94)
+10. [糖果的小灶](https://github.com/CandyZQ/FTC-Wiki-Chinese-Ver./wiki/%E7%B3%96%E6%9E%9C%E7%9A%84%E5%B0%8F%E7%81%B6)
