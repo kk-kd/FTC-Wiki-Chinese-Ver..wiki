@@ -6,4 +6,4 @@
 6.  [OnBot Java 教程](https://github.com/CandyZQ/FTC-Wiki-Chinese-Ver./wiki/OnBot-Java教程)
 7.  [Android Studio 教程](https://github.com/CandyZQ/FTC-Wiki-Chinese-Ver./wiki/Android-Studio教程)
 8.  [进阶](https://github.com/CandyZQ/FTC-Wiki-Chinese-Ver./wiki/进阶)
-9.  [疑难解答](https://github.com/CandyZQ/FTC-Wiki-Chinese-Ver./wiki/Troubleshooting)
+9.  [疑难解答](https://github.com/CandyZQ/FTC-Wiki-Chinese-Ver./wiki/%E7%96%91%E9%9A%BE%E8%A7%A3%E7%AD%94)
