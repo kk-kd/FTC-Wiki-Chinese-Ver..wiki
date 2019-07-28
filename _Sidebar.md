@@ -1,7 +1,7 @@
 1.  [主页](https://github.com/CandyZQ/FTC-Wiki-Chinese-Ver./wiki)
 2.  [FTC 控制系统](https://github.com/CandyZQ/FTC-Wiki-Chinese-Ver./wiki/FTC控制系统)
 3.  [选择编程工具](https://github.com/CandyZQ/FTC-Wiki-Chinese-Ver./wiki/选择编程工具)
-4.  [配置安卓设备](https://github.com/CandyZQ/FTC-Wiki-Chinese-Ver./wiki/配置安卓设备)
+4.  [硬件配置](https://github.com/CandyZQ/FTC-Wiki-Chinese-Ver./wiki/硬件配置)
 5.  [Blocks 教程](https://github.com/CandyZQ/FTC-Wiki-Chinese-Ver./wiki/Blocks教程)
 6.  [OnBot Java 教程](https://github.com/CandyZQ/FTC-Wiki-Chinese-Ver./wiki/OnBot-Java教程)
 7.  [Android Studio 教程](https://github.com/CandyZQ/FTC-Wiki-Chinese-Ver./wiki/Android-Studio教程)
