@@ -5,10 +5,10 @@
 
 [Eric Chin的白皮书：关于 ESD 的减轻技巧与它们的功效](https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/analysis-esd-mitigation-echin.pdf)
 
-特别感谢Doug Chin，Eric Chin 和 Greg Szczesynski所做的工作。它们为这些由 ESD 引发的问题进行了建模，并为不同减少 ESD 风险的方案打了分。我们还要特别感谢 FTC 队伍2844，8081，10523，10523a，10984，和来自亚利桑那州的志愿者队伍（包括了 Robert Garduno, Susan Garduno, Richard Gomez, Matthew Rainey, Christine Sapio, Patricia Strones，和 David Thompson）在烈日下协助测试其中一些解决方法！
+特别感谢 Doug Chin，Eric Chin 和 Greg Szczesynski 所做的工作。它们为这些由 ESD 引发的问题进行了建模，并为不同减少 ESD 风险的方案打了分。我们还要特别感谢 FTC 队伍2844，8081，10523，10523a，10984，和来自亚利桑那州的志愿者队伍（包括了 Robert Garduno, Susan Garduno, Richard Gomez, Matthew Rainey, Christine Sapio, Patricia Strones，和 David Thompson）在烈日下协助测试其中一些解决方法！
 
 ### 什么是静电放电 （ESD）过程？
-静电放电（ESD）会在带有大量电荷的导体（比如说机器人的金属框架）接触不带电或带相反电荷的导体并放电时发生。因 ESD 涉及极高电压（最高会达到几万伏），当一个物体上的电荷流向另一个不带电或带相反电荷的物体时，产生的电流将极大。
+静电放电（ESD）会在带有大量电荷的导体（比如说机器人的金属框架）接触不带电或带相反电荷的导体并放电时发生。因 ESD 涉及极高电压（最高会达到几万伏），当一个物体上的电荷流向另一个不带电或带相反电荷的物体时会产生极大的电流。
 
 <p align="center"><img src="https://github.com/FIRST-Tech-Challenge/WikiSupport/blob/master/ftc_app/images/esd/positivelyChargedRobot.png" width="500"></p>
 <p align="center">带正电的机器人靠近不带电的场地边框</p>
@@ -19,7 +19,7 @@
 <p align="center"><img src="https://github.com/FIRST-Tech-Challenge/WikiSupport/blob/master/ftc_app/images/esd/triboelectric.png" width="400"></p>
 <p align="center">机器因为摩擦生电而带电</p>
 
-就像你的棉袜与地毯摩擦会使你带电一样，机器人的轮子与场地摩擦会使机器人的金属框架带电。许多其它材料，比如说塑料和橡胶，也拥有同样的特性。因为摩擦生电的原理是将一个物体上的电荷转移到另一个物体上，所以两个物体的带电量是相同的(<这里指电量相等但是符号相反，比如说+5与-5伏>)。在 FTC 机器上，正电子会聚集在轮子上，而负电子聚集在场地的海绵板上。
+就像你的棉袜与地毯摩擦会使你带电一样，机器人的轮子与场地摩擦会使机器人的金属框架带电。许多其它材料，比如说塑料和橡胶，也拥有同样的特性。因为摩擦生电的原理是将一个物体上的电荷转移到另一个物体上，所以两个物体的带电量是相同的(<这里指电量相等但是符号相反，比如说+5与-5伏>)。在 FTC 机器上，正电子会聚集在轮子上，而负电子将聚集在场地的海绵板上。
 
 需要注意的是，相比于让机器人的轮子在场地上滚动，轮子滑过场地时会更快地积起电荷。
 
@@ -27,7 +27,7 @@
 
 电流倾向于从高电压物体流向低电压物体，直到两个物体的电压相等。如果两个物体中间有一条可供电子移动的通路（比如说一条导线），电流就会产生。在机器人比赛时，如果机器的电压高于其它金属物体（比如说场地的一部分），当带电机器人的边框接触那个金属物体时，ESD 就会发生。
 
-如果电压差足够大的话，电流也有可能在空气中以电弧的形式流通。在两个带不同电量的导体间，当空气离子化，电流被允许从一个导体流向另一个时，电弧就会发生。根据 FIRST Tech Challenge 机器的电压，电弧长度可达 3/8” (1 cm)。因为电弧几乎与两个导体直接接触表现相同，所以它可以携带大量电流。长电弧还会产生肉眼可见的火花。
+如果电压差足够大的话，电流也有可能在空气中以电弧的形式流通：在两个带不同电量的导体间，当空气离子化，电流被允许从一个导体流向另一个时，电弧就会发生。根据 FIRST Tech Challenge 机器的电压，电弧长度可达 3/8” (1 cm)。因为电弧几乎与两个导体直接接触表现相同，所以它可以携带大量电流。长电弧还会产生肉眼可见的火花。
 
 <p align="center"><img src="https://github.com/FIRST-Tech-Challenge/WikiSupport/blob/master/ftc_app/images/esd/discharging.png" width="400"></p>
 <p align="center">两个带电相反的球体间的电弧</p>
@@ -67,7 +67,7 @@ _FIRST_ 建议主办方使用 [ACL Heavy Duty Staticide](https://www.aclstaticid
 隔离电子元件和机器人的金属框架能够帮助避免这种异常电流。
 
 ##### 小步骤A：将电子元件安装在绝缘材料上
-将电子元件安装在绝缘材料上，比如说一张薄胶合板或 PVC type A，能够帮助减少因金属框架与电子元件带来的 ESD 风险。使用绝缘坚硬的板状材料对布线和应力释放（strain relieving）(<指的是防止导线和接头/插头分离>)会有帮助。
+将电子元件安装在绝缘材料上，比如说一张薄胶合板或 PVC type A，能够帮助减少因金属框架与电子元件带来的 ESD 风险。绝缘坚硬的板状材料对布线和应力释放（strain relieving）(<指的是防止导线和接头/插头分离>)会有帮助。
 
 <p align="center"><img src="https://github.com/FIRST-Tech-Challenge/WikiSupport/blob/master/ftc_app/images/esd/mountonplywood.jpg" width="500"></p>
 
@@ -103,17 +103,17 @@ _FIRST_ 建议主办方使用 [ACL Heavy Duty Staticide](https://www.aclstaticid
 
 #### 第4步：用赛事批准的导线将金属框架接地
 
-由于完全隔离电控部分非常困难，通过将电控在机器金属框架上接地来防止这两者之间产生电压差会是一个有力的方案。这可以减少在机器框架和电控部分之间产生电流的可能。
+由于完全隔离电控部分非常困难，通过将电控在机器金属框架上接地来防止这两者之间产生电压差会是另一个有效的方案。这可以减少在机器框架和电控部分之间产生电流的可能。
 
 <p align="center"><img src="https://github.com/FIRST-Tech-Challenge/WikiSupport/blob/master/ftc_app/images/esd/REV-31-1269-ResistiveGroundingStrap.jpg" width="300"></p>
 <p align="center">REV Resistive Grounding Strap (REV-31-1269) 是赛事批准的地线。</p>
 
-非常重要的一点是地线**只能是 FIRST 批准的商用导线**（比如说，REV-31-1269 Resistive Grounding Strap）。FIRST 批准的导线内有一个大小合适的电阻。这个电阻非常关键，因为它能防止当机器电子元件的火线意外使机器人框架短路时，过量电流流入框架。并且商用地线使用了键联结，这个设计可以避免使用者意外将火线与框架相连。
+非常重要的一点是地线**只能是 FIRST 批准的商用导线**（比如说，REV-31-1269 Resistive Grounding Strap）。FIRST 批准的导线内有一个大小合适的电阻。这个电阻非常关键，它能防止当电子元件火线意外使机器人框架短路时，过量电流流入框架。除此之外，商用地线还使用了键联结，这个设计可以避免使用者意外将火线与框架相连。
 
 需要注意的是如果队伍正在使用安德森接头，需要用 REV 安德森转 XT30连接线（REV Robotics Anderson Powerpole to XT30 Adapter cable）来连接 REV 地线（REV Robotics' Resistive Grounding Strap）：
 
 <p align="center"><img src="https://github.com/FIRST-Tech-Challenge/WikiSupport/blob/master/ftc_app/images/esd/REV-31-1385-AndersonPowerPoleToXT30.png" width="300"></p>
-<p align="center">REV-31-1385 转换线被批准可以和 REV's Resistive Grounding Strap 一起使用</p>
+<p align="center">REV-31-1385 转换线被批准可以和 REV 地线一起使用</p>
 
 将 FIRST 批准的地线一端接入主控上的 XT30 口可以将电子元件接地，再将另一端用导电的（比如，金属）螺丝固定在机器人框架上。
 
