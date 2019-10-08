@@ -29,7 +29,7 @@ FTC 系统支持 “UVC”，或者说 USB 视频类（USB Video Device Class）
 除此之外，规则 <RE14> 允许队伍使用 Powered USB Hub（外接电源的 USB Hub）来完成这个连接。如果队伍使用 Powered USB Hub，只可以通过一下方法之一给 USB Hub 供电：
 
 1.	一个外接 USB 5V 电池组(<其实就是电池>)。
-2.	REV 主控 5V DC Aux 电源接口（这个方法有一定技术含量）
+2.	REV 主控 5V DC Aux 电源接口（这个方法有一定技术含量）。
 
 FIRST 在测试了一些 USB 2.0 powered USB Hub 后推荐队伍使用 Anker 的一款。在写这个文档的时间点，这个 Hub 可以在 [Amazon.com](https://www.amazon.com/Anker-Ultra-Slim-Portable-Adapter-Notebook/dp/B0192LPK5M/ref=sr_1_1?s=electronics&ie=UTF8&qid=1543857698&sr=1-1&keywords=Anker+4-Port+USB+3.0+Ultra-Slim+Portable+Data+Hub+with+12W+Power+Adapter+for+MacBook%2C+Mac+Pro%2FMini%2C+iMac%2C+XPS%2C+Surface+Pro%2C+Notebook+PCs+and+More) 买到。(<国内自己某宝啦应该有，没有的话其它也可以用的>) 
 
